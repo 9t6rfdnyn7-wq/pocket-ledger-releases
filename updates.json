@@ -11,12 +11,12 @@
       "version": "4.83.0"
     },
     "windows": {
-      "buildNumber": 48201,
-      "bytes": 136976259,
-      "downloadUrl": "https://github.com/9t6rfdnyn7-wq/pocket-ledger-releases/releases/download/v4.82-build48201/Pocket-Ledger-4.82.0-Windows-x64-Setup.exe",
+      "buildNumber": 48301,
+      "bytes": 137141001,
+      "downloadUrl": "https://github.com/9t6rfdnyn7-wq/pocket-ledger-releases/releases/download/v4.83-build48301/Pocket-Ledger-4.83.0-Windows-x64-Setup.exe",
       "ready": true,
-      "sha256": "2a1d159c25c737754b4c1db5b8dd9d6f16f505445217eb842fac63b2245ea682",
-      "version": "4.82.0"
+      "sha256": "bda958b54472f013aa47a05d1eb127195ddab3bd4e0a55da7facc13e52d1b84a",
+      "version": "4.83.0"
     }
   },
   "schemaVersion": 1
