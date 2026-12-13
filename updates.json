@@ -3,12 +3,12 @@
   "channel": "stable",
   "platforms": {
     "macos": {
-      "buildNumber": 48701,
-      "bytes": 31987053,
-      "downloadUrl": "https://github.com/9t6rfdnyn7-wq/pocket-ledger-releases/releases/download/v4.87-build48701/Pocket-Ledger-4.87.0-macOS-universal-test.dmg",
+      "buildNumber": 48801,
+      "bytes": 32003410,
+      "downloadUrl": "https://github.com/9t6rfdnyn7-wq/pocket-ledger-releases/releases/download/v4.88-build48801/Pocket-Ledger-4.88.0-macOS-universal-test.dmg",
       "ready": true,
-      "sha256": "1b942eb735caad0c726a00179a7c9af39c21e84006fadd2427902226ea3ce949",
-      "version": "4.87.0"
+      "sha256": "77284bbf7ea8333d82cc24201f6975a51367a4164605a63c1a8a31ad2f967522",
+      "version": "4.88.0"
     },
     "windows": {
       "buildNumber": 48701,
